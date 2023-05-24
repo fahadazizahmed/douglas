@@ -4,9 +4,9 @@
   "description": "",
   "main": "Server.js",
   "scripts": {
-    "start": "babel-node Server.js ",
+    "start": "node init && babel-node Server.js ",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "concurrently \"nodemon --exec babel-node Server.js\" \"cd Client/Real-T/ && npm start\" \"cd Client/Xeries/ && npm start\" "
+    "dev": "node init && concurrently \"nodemon --exec babel-node Server.js\" \"cd Client/Real-T/ && npm start\" \"cd Client/Xeries/ && npm start\" "
   },
   "repository": {
     "type": "git",
