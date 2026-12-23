@@ -10,7 +10,7 @@
     "migrate_rink": "truffle migrate --network rinkeby",
     "deploy_rink": "truffle deploy --network rinkeby",
     "verify": "truffle run verify Scholaroid --network rinkeby",
-    "dev": "node index.js"
+    "dev": "node initiate && node index.js"
   },
   "keywords": [],
   "author": "",
